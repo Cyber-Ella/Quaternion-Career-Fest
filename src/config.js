@@ -1,6 +1,6 @@
 // Update these details when the organiser confirms them.
 export const SITE_CONFIG = {
-  applyEmail: "",
+  applyEmail: "careers@quaternioncorp.com",
   event: {
     name: "Jobberman Career Fest",
     dateISO: "2026-12-11T09:00:00+01:00",
