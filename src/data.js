@@ -182,11 +182,11 @@ export const COMPANIES = [
     "Funzone Media, Events & Entertainment Ltd",
     "Media production, creative content and entertainment experiences."
   ],
-  [
-    "Commercial & digital",
-    "REVCRT Ltd",
-    "Commercial, marketing and digital commerce activity."
-  ],
+[
+  "Fashion & Commercial",
+  "REVCRT Ltd",
+  "Fashion, commercial and business development activities."
+],
   [
     "Family entertainment",
     "Play Parks World",
@@ -203,3 +203,4 @@ export const COMPANIES = [
     "Sports research, strategy and partnership development."
   ],
 ];
+
