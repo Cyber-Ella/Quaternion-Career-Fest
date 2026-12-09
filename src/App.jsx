@@ -343,69 +343,155 @@ Area of interest: ${form.area || '-'}
         </section>
 
         {/* ABOUT SECTION */}
-        <section className="section about-section" id="about">
-          <div className="wrap about-layout">
-            <div className="section-index">
-              01 <span>— ABOUT THE GROUP</span>
+<section className="section about-section" id="about">
+  <div className="wrap about-layout">
+
+    <div className="section-index">
+      01 <span>— ABOUT THE GROUP</span>
+    </div>
+
+    {/* INTRODUCTION */}
+    <div className="about-content">
+
+      <p className="section-kicker">WHO WE ARE</p>
+
+      <h2>
+        Four equal elements.
+        <br />
+        <em>Something greater.</em>
+      </h2>
+
+      <div className="about-intro-grid">
+
+        <div className="about-intro-text">
+
+          <p className="large-copy">
+            <strong>QUATERNION CORP</strong> is a diversified business
+            corporation built on a simple philosophy: four equal
+            elements, coming together to create something greater.
+          </p>
+
+          <p className="small-copy">
+            Our journey began in <strong>2002</strong>, with the
+            establishment of our first business. Over the years,
+            that entrepreneurial foundation has grown into a
+            connected ecosystem of businesses spanning trade and
+            investment, sports, professional services, branding and
+            manufacturing, fashion, media and entertainment,
+            environmental sustainability, experiences and venture
+            creation.
+          </p>
+
+        </div>
+
+        <figure className="about-photo">
+          <img
+            src="/images/culture-1.jpg"
+            alt="Professionals collaborating and sharing ideas"
+            loading="lazy"
+          />
+          <figcaption>
+            QUATERNION CORP / PEOPLE AND POSSIBILITIES
+          </figcaption>
+        </figure>
+
+      </div>
+
+      {/* COMPANY HISTORY */}
+      <div className="about-history">
+
+        <div className="history-year">2002</div>
+
+        <div className="history-copy">
+          <p className="section-kicker">OUR JOURNEY</p>
+
+          <h3>Built on enterprise.<br /><em>Growing through possibility.</em></h3>
+
+          <p>
+            Our journey began with the establishment of our first
+            business. Today, that foundation continues to inform
+            the growth of a connected ecosystem of businesses.
+          </p>
+        </div>
+
+      </div>
+
+      {/* BUSINESS ECOSYSTEM */}
+      <div className="about-ecosystem">
+
+        <p className="section-kicker">OUR BUSINESS ECOSYSTEM</p>
+
+        <h3>
+          Diverse sectors.
+          <br />
+          <em>One connected group.</em>
+        </h3>
+
+        <div className="ecosystem-grid">
+
+          {[
+            'Trade & Investment',
+            'Sports',
+            'Professional Services',
+            'Branding & Manufacturing',
+            'Fashion',
+            'Media & Entertainment',
+            'Environmental Sustainability',
+            'Experiences',
+            'Venture Creation'
+          ].map((item, index) => (
+            <div className="ecosystem-item" key={item}>
+              <span>{String(index + 1).padStart(2, '0')}</span>
+              <strong>{item}</strong>
+              <span className="ecosystem-arrow">↗</span>
             </div>
+          ))}
 
-            <div className="about-content">
-              <p className="section-kicker">ABOUT QUATERNION CORP</p>
+        </div>
 
-              <h2>
-                Four equal elements.<br />
-                <em>Something greater.</em>
-              </h2>
+      </div>
 
-              <div className="about-copy">
-                <p className="large-copy">
-                  <strong>QUATERNION CORP</strong> is a diversified business
-                  corporation built on a simple philosophy:
-                  <strong>
-                    {' '}four equal elements, coming together to create
-                    something greater.
-                  </strong>
-                </p>
+      {/* HOW WE WORK */}
+      <div className="about-philosophy">
 
-                <p className="small-copy">
-                  Our journey began in <strong>2002</strong>, with the
-                  establishment of our first business. Over the years, that
-                  entrepreneurial foundation has grown into a connected
-                  ecosystem of businesses spanning
-                  <strong>
-                    {' '}trade and investment, sports, professional services,
-                    branding and manufacturing, fashion, media and
-                    entertainment, environmental sustainability, experiences
-                    and venture creation.
-                  </strong>
-                </p>
+        <div>
+          <p className="section-kicker">HOW WE WORK</p>
+          <h3>
+            Independent businesses.
+            <br />
+            <em>Shared growth.</em>
+          </h3>
+        </div>
 
-                <p className="small-copy">
-                  Our businesses operate independently, but they are designed
-                  to complement one another, creating opportunities for
-                  collaboration, innovation and shared growth.
-                </p>
+        <div className="philosophy-copy">
 
-                <p className="small-copy">
-                  As we build the next chapter of QUATERNION CORP,
-                  <strong>
-                    {' '}we are building more than businesses. We are building
-                    people, capabilities and opportunities.
-                  </strong>
-                </p>
+          <p>
+            Our businesses operate independently, but they are
+            designed to complement one another, creating
+            opportunities for collaboration, innovation and
+            shared growth.
+          </p>
 
-                <p className="small-copy">
-                  And we are looking for talented people who want to be part of
-                  that journey.
-                </p>
+          <p>
+            As we build the next chapter of QUATERNION CORP,
+            we are building more than businesses. We are building
+            people, capabilities and opportunities.
+          </p>
 
-                <p className="large-copy">
-                  <strong>BUILD WITH US.</strong>
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
+          <p>
+            And we are looking for talented people who want to
+            be part of that journey.
+          </p>
+
+          <strong className="about-closing">BUILD WITH US.</strong>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
 
         {/* MANIFESTO */}
         <section className="manifesto">
