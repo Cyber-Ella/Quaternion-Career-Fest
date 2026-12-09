@@ -129,7 +129,7 @@ export default function App() {
       <section className="section about-section" id="about"><div className="wrap about-layout">
         <div className="section-index">01 <span>— ABOUT THE GROUP</span></div>
         <div className="about-content">
-        <p className="section-kicker">ABOUT QUATERNION CORP</>
+        <p className="section-kicker">ABOUT QUATERNION CORP<p/>
         <h2>Four equal elements.<br/>
           <em>Something greater.</em>
         </h2>
