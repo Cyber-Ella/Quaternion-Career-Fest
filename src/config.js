@@ -6,8 +6,8 @@ export const SITE_CONFIG = {
     dateISO: "2026-12-11T09:00:00+01:00",
     dateLabel: "11 December 2026",
     city: "Lagos, Nigeria",
-    time: "",
-    venue: "",
+    time: "10:00 AM",
+    venue: "Alpha Hall, Plot A3C Ikosi Road, Oregun, Ikeja, Lagos (DCC Estates)",
     booth: ""
   },
   siteUrl: "",
