@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#202428"/><path d="M0 0H300V7H0Z" fill="#1264d6"/><path d="M300 0H600V7H300Z" fill="#08783e"/><path d="M600 0H900V7H600Z" fill="#f28c18"/><path d="M900 0H1200V7H900Z" fill="#a7adb2"/>
+<g opacity=".18" stroke="#dce1df" fill="none" stroke-width="12"><path d="M760 95h270v330H760V235h135V95"/><path d="M850 185h270v330H850V325h135V185"/></g>
+<text x="80" y="110" fill="#dce1df" font-family="Arial,sans-serif" font-size="25" letter-spacing="5">QUATERNION CORP</text><text x="80" y="310" fill="#f2f2ee" font-family="Arial,sans-serif" font-size="130" font-weight="700" letter-spacing="-8">Build</text><text x="80" y="440" fill="#a7adb2" font-family="Georgia,serif" font-size="130" font-style="italic">with us.</text><text x="85" y="520" fill="#a7adb2" font-family="Arial,sans-serif" font-size="23" letter-spacing="2">CAREER FEST 2026  /  EXPLORE OPPORTUNITIES</text>
+<rect x="80" y="565" width="65" height="8" fill="#1264d6"/><rect x="145" y="565" width="65" height="8" fill="#08783e"/><rect x="210" y="565" width="65" height="8" fill="#f28c18"/>
+</svg>
