@@ -128,16 +128,55 @@ export default function App() {
 
       <section className="section about-section" id="about"><div className="wrap about-layout">
         <div className="section-index">01 <span>— ABOUT THE GROUP</span></div>
-        <div className="about-content"><p className="section-kicker">A group built to build</p><h2>Good work happens<br/><em>when people move it forward.</em></h2>
-          <div className="about-copy"><p className="large-copy">Quaternion brings together a growing portfolio of businesses and capabilities. We welcome thoughtful people who want to create, deliver, solve and grow with us.</p><p className="small-copy">Across different industries, our teams bring ideas into the world — through relationships, expertise, creativity and the discipline to get things done.</p></div>
-          <figure className="about-photo"><img src="/images/about.jpg" alt="A Quaternion team member at work"/><figcaption><span>PEOPLE FIRST</span><span>IDEAS INTO ACTION / 01</span></figcaption></figure>
-          <div className="capabilities">{[
-            ['01','Commercial & revenue','Build relationships, partnerships and sustainable growth.','green'],
-            ['02','Marketing & digital','Shape brands, communities and digital experiences.','blue'],
-            ['03','Creative & production','Turn ideas into content, experiences and products.','orange'],
-            ['04','Operations & expertise','Make the work stronger, smarter and more effective.','silver']
-          ].map(([n,t,d,c]) => <article className="capability" key={n}><span className={`cap-number ${c}`}>{n}</span><div><h3>{t}</h3><p>{d}</p></div><Arrow diagonal /></article>)}</div>
-        </div>
+        <div className="about-content">
+        <p className="section-kicker">ABOUT QUATERNION CORP</>
+        <h2>Four equal elements.<br/>
+          <em>Something greater.</em>
+        </h2>
+
+  <div className="about-copy">
+
+    <p className="large-copy">
+      <strong>QUATERNION CORP</strong> is a diversified business
+      corporation built on a simple philosophy:
+      <strong> four equal elements, coming together to create
+      something greater.</strong>
+    </p>
+
+    <p className="small-copy">
+      Our journey began in <strong>2002</strong>, with the
+      establishment of our first business. Over the years,
+      that entrepreneurial foundation has grown into a
+      connected ecosystem of businesses spanning
+      <strong> trade and investment, sports, professional
+      services, branding and manufacturing, fashion, media
+      and entertainment, environmental sustainability,
+      experiences and venture creation.</strong>
+    </p>
+
+    <p className="small-copy">
+      Our businesses operate independently, but they are
+      designed to complement one another, creating
+      opportunities for collaboration, innovation and
+      shared growth.
+    </p>
+
+    <p className="small-copy">
+      As we build the next chapter of QUATERNION CORP,
+      <strong> we are building more than businesses.
+      We are building people, capabilities and opportunities.</strong>
+    </p>
+
+    <p className="small-copy">
+      And we are looking for talented people who want to
+      be part of that journey.
+    </p>
+
+    <p className="large-copy">
+      <strong>BUILD WITH US.</strong>
+    </p>
+
+  </div>
       </div></section>
 
       <section className="manifesto"><div className="wrap manifesto-inner"><BrandMark/><p>Different disciplines.<br/><em>Shared ambition.</em></p><span>QUATERNION CORP / BUILD WITH US</span></div></section>
