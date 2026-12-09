@@ -217,4 +217,114 @@
     min-height: 75px;
   }
 
+   
+}
+  /* =================================
+QUATERNION BRAND REFINEMENTS
+================================= */
+
+/* Thinner decorative maze lines */
+.art-maze span {
+border-width: 2px;
+}
+
+/* More delicate grid lines */
+.art-grid-lines {
+background-image:
+linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+}
+
+/* Refined About section */
+.about-section {
+padding-top: 100px;
+padding-bottom: 100px;
+}
+
+.about-intro-grid {
+gap: 65px;
+}
+
+.about-intro-text .large-copy {
+font-size: 19px;
+line-height: 1.8;
+color: #e3e5e1;
+}
+
+.about-intro-text .small-copy {
+color: #a7adb2;
+}
+
+/* About image */
+.about-photo {
+border: 1px solid rgba(255,255,255,.14);
+}
+
+.about-photo img {
+transition: transform .6s ease;
+}
+
+.about-photo:hover img {
+transform: scale(1.025);
+}
+
+/* History section */
+.about-history {
+border-top: 1px solid rgba(235,239,239,.16);
+border-bottom: 1px solid rgba(235,239,239,.16);
+}
+
+.history-year {
+color: #a7adb2;
+}
+
+/* Business ecosystem */
+.ecosystem-grid {
+border-top: 1px solid rgba(235,239,239,.16);
+}
+
+.ecosystem-item {
+border-bottom: 1px solid rgba(235,239,239,.16);
+}
+
+.ecosystem-item strong {
+color: #e3e5e1;
+}
+
+.ecosystem-arrow {
+color: var(--orange);
+}
+
+/* Philosophy section */
+.about-philosophy {
+border-top: 1px solid rgba(235,239,239,.16);
+}
+
+.about-closing {
+color: var(--orange);
+font-weight: 700;
+}
+
+/* Mobile refinements */
+@media (max-width: 680px) {
+.art-maze span {
+border-width: 1.5px;
+}
+
+.about-section {
+padding-top: 70px;
+padding-bottom: 70px;
+}
+
+.about-intro-grid {
+gap: 30px;
+}
+
+.about-intro-text .large-copy {
+font-size: 17px;
+}
+
+.about-photo img {
+height: 260px;
+}
 }
