@@ -287,13 +287,6 @@ Area of interest: ${form.area || '-'}
                 alt="Black African professionals collaborating around a laptop"
               />
 
-              <div className="art-index">Q / 01</div>
-
-              <div className="art-caption">
-                <span>QUATERNION GROUP</span>
-                <span>PEOPLE MAKE THE DIFFERENCE</span>
-              </div>
-
               <div className="art-coordinate">
                 06° 27' N&nbsp;&nbsp; 03° 24' E
               </div>
