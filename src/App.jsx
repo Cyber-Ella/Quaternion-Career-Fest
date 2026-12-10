@@ -283,20 +283,11 @@ Area of interest: ${form.area || '-'}
             <div className="hero-art" aria-label="Quaternion professionals collaborating">
               <img
                 className="hero-art-photo"
-                src="/images/hero.jpg"
+                src="/images/hero.png"
                 alt="Black African professionals collaborating around a laptop"
               />
 
               <div className="art-index">Q / 01</div>
-              <div className="art-grid-lines" />
-
-              <div className="art-maze">
-                <span className="maze-a" />
-                <span className="maze-b" />
-                <span className="maze-c" />
-                <span className="maze-d" />
-                <span className="maze-e" />
-              </div>
 
               <div className="art-caption">
                 <span>QUATERNION GROUP</span>
@@ -390,6 +381,16 @@ Area of interest: ${form.area || '-'}
             alt="Professionals collaborating and sharing ideas"
             loading="lazy"
           />
+          <div className="art-grid-lines" />
+
+              <div className="art-maze">
+                <span className="maze-a" />
+                <span className="maze-b" />
+                <span className="maze-c" />
+                <span className="maze-d" />
+                <span className="maze-e" />
+              </div>
+          
           <figcaption>
             QUATERNION CORP / PEOPLE AND POSSIBILITIES
           </figcaption>
