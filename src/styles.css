@@ -328,3 +328,14 @@ font-size: 17px;
 height: 260px;
 }
 }
+
+/* ABOUT IMAGE OVERLAYS */
+.about-photo {
+  position: relative;
+  overflow: hidden;
+}
+
+.about-photo .art-grid-lines,
+.about-photo .art-maze {
+  position: absolute;
+}
